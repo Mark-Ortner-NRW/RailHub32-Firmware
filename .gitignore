@@ -1,0 +1,17 @@
+# Node modules
+node_modules/
+package-lock.json
+yarn.lock
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Screenshots
+screenshot.png
+*.png
+
+# OS
+.DS_Store
+Thumbs.db

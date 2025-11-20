@@ -1,0 +1,12 @@
+{
+  "name": "railhub32-firmware",
+  "version": "1.0.0",
+  "description": "Playwright scripts for RailHub32 Firmware",
+  "scripts": {
+    "screenshot": "node screenshot.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
+

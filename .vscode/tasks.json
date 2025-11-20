@@ -1,0 +1,45 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Take Screenshot",
+      "type": "shell",
+      "command": "node",
+      "args": [
+        "playwright/screenshot.js",
+        "http://10.8.0.97:9900"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new",
+        "focus": false,
+        "clear": false
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      }
+    },
+    {
+      "label": "Upload and Monitor",
+      "type": "shell",
+      "command": "pio run -e esp32dev -t upload && pio device monitor -e esp32dev",
+      "windows": {
+        "command": "pio run -e esp32dev -t upload; if ($?) { pio device monitor -e esp32dev }"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "focus": true,
+        "clear": false
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
+
